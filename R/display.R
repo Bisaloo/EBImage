@@ -215,7 +215,7 @@ displayWidget <- function(x, title, embed = !interactiveMode(), tempDir = tempfi
   
   if ( isTRUE(embed) ) {
     
-    data <- sapply(frames, function(i) base64Encode(writePNG(getFrame(x, i, 'render'))))
+    data <- sapply(frames, function(i) base64_enc(writePNG(getFrame(x, i, 'render'))))
     data <- sprintf("data:image/png;base64,%s", data)
     
   } else {

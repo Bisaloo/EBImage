@@ -12,7 +12,7 @@ importFrom("jpeg", "readJPEG", "writeJPEG")
 importFrom("png", "readPNG", "writePNG")
 importFrom("fftwtools", "fftw2d")
 importFrom("utils", "browseURL")
-importFrom("RCurl", "base64Encode")
+importFrom("jsonlite", "base64_enc")
 importFrom("htmltools", "htmlDependency")
 importFrom("htmlwidgets", "createWidget", "sizingPolicy")
 
